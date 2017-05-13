@@ -6,12 +6,12 @@ This wiki will shed some light on exploiting the full potential of `doom-themes`
 ## Neotree integration
 
 ```emacs-lisp
-(require 'doom-neotree)
+(doom-themes-neotree-config)
 ```
 
 This modifies [neotree] to use icons for folders and files (as shown in the [screenshots]).
 
-**This requires [all-the-icons] and its fonts installed.**
+**This requires [all-the-icons] and its fonts installed. Run `all-the-icons-install-fonts` to install its fonts.**
 
 Note: this disables `neo-vc-integration` because the two are incompatible.
 
@@ -55,11 +55,11 @@ Note: this disables `neo-vc-integration` because the two are incompatible.
 
 ```emacs-lisp
 ;; brighter source buffers (that represent files)
-(add-hook 'find-file-hook 'doom-buffer-mode-maybe)
+(add-hook 'find-file-hook #'doom-buffer-mode-maybe)
 ;; ...if you use auto-revert-mode
-(add-hook 'after-revert-hook 'doom-buffer-mode-maybe)
+(add-hook 'after-revert-hook #'doom-buffer-mode-maybe)
 ;; And you can brighten other buffers (unconditionally) with:
-(add-hook 'ediff-prepare-buffer-hook 'doom-buffer-mode)
+(add-hook 'ediff-prepare-buffer-hook #'doom-buffer-mode)
 ```
 
 I prefer that source code buffers are visually distinguishable from non-code buffers, like popup message windows or sidebars. `doom-buffer-mode` accomplishes this by remapping faces buffer-locally.
