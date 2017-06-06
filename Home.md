@@ -1,9 +1,4 @@
-# Doom Themes
-
-This wiki will shed some light on exploiting the full potential of `doom-themes`. If you only use it for the colorscheme, the installation instructions in the README will be enough. Otherwise, there are other features you might like to take advantage of:
-
-
-## Neotree integration
+# Customizing neotree theme
 
 ```emacs-lisp
 (doom-themes-neotree-config)
