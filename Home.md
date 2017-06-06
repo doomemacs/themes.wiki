@@ -51,21 +51,5 @@ Note: this disables `neo-vc-integration` because the two are incompatible.
   + `doom-neotree-data-file-face` (json, xml, toml, yaml, etc.)
 
 
-## Brighter source code (i.e. "real") buffers
-
-```emacs-lisp
-;; brighter source buffers (that represent files)
-(add-hook 'find-file-hook #'doom-buffer-mode-maybe)
-;; ...if you use auto-revert-mode
-(add-hook 'after-revert-hook #'doom-buffer-mode-maybe)
-;; And you can brighten other buffers (unconditionally) with:
-(add-hook 'ediff-prepare-buffer-hook #'doom-buffer-mode)
-```
-
-I prefer that source code buffers are visually distinguishable from non-code buffers, like popup message windows or sidebars. `doom-buffer-mode` accomplishes this by remapping faces buffer-locally.
-
-Keep in mind _this will not work in the terminal_, but should degrade gracefully.
-
-
 [neotree]: https://github.com/jaypei/emacs-neotree
 [screenshots]: https://github.com/hlissner/emacs-doom-theme/tree/screenshots
