@@ -42,12 +42,12 @@ Note: this disables `neo-vc-integration` because the two are incompatible.
 + These faces can be customized:
   + `doom-themes-neotree-dir-face`: face for folders
   + `doom-themes-neotree-file-face`: face for files
-+ If `doom-themes-neotree-enable-type-colors` is non-nil, file and folder entries will
-  be colored with these faces, depending on their "type":
-  + `doom-themes-neotree-hidden-file-face` (dotfiles, *.o, *.pyc, *.elc, etc)
-  + `doom-themes-neotree-text-file-face` (READMEs, LICENSEs, org, md, etc.)
-  + `doom-themes-neotree-media-file-face` (images, video, audio, archives, etc.)
-  + `doom-themes-neotree-data-file-face` (json, xml, toml, yaml, etc.)
+  + If `doom-themes-neotree-enable-type-colors` is non-nil, file and folder entries will
+    be colored with these faces, depending on their "type":
+    + `doom-themes-neotree-hidden-file-face` (dotfiles, *.o, *.pyc, *.elc, etc)
+    + `doom-themes-neotree-text-file-face` (READMEs, LICENSEs, org, md, etc.)
+    + `doom-themes-neotree-media-file-face` (images, video, audio, archives, etc.)
+    + `doom-themes-neotree-data-file-face` (json, xml, toml, yaml, etc.)
 
 
 [neotree]: https://github.com/jaypei/emacs-neotree
