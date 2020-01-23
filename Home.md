@@ -11,14 +11,18 @@ This modifies [neotree] to use icons for folders and files (as shown in the [scr
 Note: this disables `neo-vc-integration` because the two are incompatible.
 
 **Options:**
-+ `doom-neotree-enable-file-icons` (default: `t`)
-+ `doom-neotree-enable-folder-icons` (default: `t`)
-+ `doom-neotree-enable-chevron-icons` (default: `t`)
-+ `doom-neotree-file-icons` determines what style of icons to use:
++ `doom-themes-neotree-enable-file-icons` (default: `t`)
++ `doom-themes-neotree-enable-folder-icons` (default: `t`)
++ `doom-themes-neotree-open-chevron-icons` (default: `t`)
++ `doom-themes-neotree-closed-chevron-icons` (default: `t`)
++ `doom-themes-neotree-file-icons` determines what style of icons to use:
   + `t`: use the wide range of [all-the-icons] file type icons.
   + `'simple`: use a minimialistic set of file icons (most akin to
     Atom's default iconset).
   + `nil`: only use the folder icon for directories. No icons for files.
++ Customize what icon is used for what type of files/folders with:
+  + `doom-themes-neotree-file-rules`
+  + `doom-themes-neotree-dir-rules`
 + Customize the icons with:
   + `doom-neotree-enable-type-colors` (default: `t`): if non-nil, and
     `doom-neotree-file-icons` is `simple`, then color files/folders by category
@@ -36,14 +40,14 @@ Note: this disables `neo-vc-integration` because the two are incompatible.
   + `doom-neotree-enable-variable-pitch` (default: `t`): if non-nil, file/folder
     labels will have the `variable-pitch` face applied to them.
 + These faces can be customized:
-  + `doom-neotree-dir-face`: face for folders
-  + `doom-neotree-file-face`: face for files
-+ If `doom-neotree-enable-type-colors` is non-nil, file and folder entries will
+  + `doom-themes-neotree-dir-face`: face for folders
+  + `doom-themes-neotree-file-face`: face for files
++ If `doom-themes-neotree-enable-type-colors` is non-nil, file and folder entries will
   be colored with these faces, depending on their "type":
-  + `doom-neotree-hidden-file-face` (dotfiles, *.o, *.pyc, *.elc, etc)
-  + `doom-neotree-text-file-face` (READMEs, LICENSEs, org, md, etc.)
-  + `doom-neotree-media-file-face` (images, video, audio, archives, etc.)
-  + `doom-neotree-data-file-face` (json, xml, toml, yaml, etc.)
+  + `doom-themes-neotree-hidden-file-face` (dotfiles, *.o, *.pyc, *.elc, etc)
+  + `doom-themes-neotree-text-file-face` (READMEs, LICENSEs, org, md, etc.)
+  + `doom-themes-neotree-media-file-face` (images, video, audio, archives, etc.)
+  + `doom-themes-neotree-data-file-face` (json, xml, toml, yaml, etc.)
 
 
 [neotree]: https://github.com/jaypei/emacs-neotree
