@@ -1,16 +1,25 @@
-# Customizing neotree theme
+This extension modifies neotree to:
+
++ Look like [Atom's sidebar](https://atom.io/) (and uses a minimalistic icon set by default).
++ Displays folder/file labels in `variable-pitch` (rather than a monospace font), which is easier to read and takes up less horizontal space.
++ Adds more settings for you to customize neotree with (to control line height, icon size, etc).
+
+## Requirements
++ This requires the [all-the-icons] package and its fonts to be installed. 
+
+  Run `M-x all-the-icons-install-fonts` to install its fonts.
+
++ Note: this disables `neo-vc-integration` because the two are incompatible.
+
+## Installation
+Once the `doom-themes` plugin is installed, you need only run `doom-themes-neotree-config`:
 
 ```emacs-lisp
-(doom-themes-neotree-config)
+(with-eval-after-load 'doom-themes
+  (doom-themes-neotree-config))
 ```
 
-This modifies [neotree] to use icons for folders and files (as shown in the [screenshots]).
-
-**This requires [all-the-icons] and its fonts installed. Run `all-the-icons-install-fonts` to install its fonts.**
-
-Note: this disables `neo-vc-integration` because the two are incompatible.
-
-**Options:**
+## Options
 + `doom-themes-neotree-enable-file-icons` (default: `t`)
 + `doom-themes-neotree-enable-folder-icons` (default: `t`)
 + `doom-themes-neotree-open-chevron-icons` (default: `t`)
